@@ -47,10 +47,6 @@ Cheats:
            take nearest outfit, bring all items
   Freelancer: reveal the leader (showdowns), campaign layout
            (normal / random / repeat last).
-  Sniper Assassin maps: 47 stays on the perch, but the free camera
-           (Movement menu) can fly anywhere on the map.
-  In pickers, LT / RT jump 10 at a time, and holding Left / Right
-  speeds up the longer you hold it.
   Your cheats (god mode, invisible, weapon cheats, wall piercing, game
   speed, 47's speed) are remembered and switch back on next time.
   "All NPC" options only affect NPCs who are in the level right now.
